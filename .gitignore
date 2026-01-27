@@ -1,0 +1,53 @@
+# Compiled binaries and executables
+supervisor
+worker
+*.out
+*.exe
+
+# Object files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+# Dependency files
+*.d
+*.dep
+
+# Build directories
+build/
+dist/
+bin/
+obj/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Debugging
+*.gdb
+*.dSYM/
+
+# Test output
+*.log
+test_output.txt
+/tmp/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Temporary files
+*.tmp
+*.bak
+*.rej
